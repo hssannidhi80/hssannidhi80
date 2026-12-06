@@ -34,7 +34,7 @@ I build data pipelines and backend systems that keep working when the data gets 
     <td width="33%" valign="top">
       <a href="https://github.com/hssannidhi80/ContractPilot"><img src="contractpilot.png" width="100%" alt="ContractPilot" /></a>
       <h3>ContractPilot</h3>
-      <p>🏆 <strong>Sponsor track</strong><br />DevFest '26</p>
+      <p>🏆 <strong>Best Use of Flowglad</strong><br />DevFest '26</p>
       <p>Contract review backend with 5 MCP servers for OCR ingestion, RAG retrieval and clause analysis. All 6 services start with one Docker Compose command.</p>
       <p><code>FastAPI</code> <code>MCP</code> <code>Docker</code></p>
     </td>
